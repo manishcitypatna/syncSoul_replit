@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "YR_TjXf2CRvmpxte5VQZ0"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-aria.png"
+type = "image"
+title = "Aria Lifestyle Influencer"
+
+[[generated]]
+id = "4G09KOPJUTIWOAMWLtZAu"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-max.png"
+type = "image"
+title = "Max Tech Influencer"
+
+[[generated]]
+id = "-Tl8a5JTMglYcZuqX9izr"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-luna.png"
+type = "image"
+title = "Luna Beauty Influencer"
+
+[[generated]]
+id = "OfpJ7M_A5xgq6sg0Vm06v"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-kai.png"
+type = "image"
+title = "Kai Fitness Influencer"
+
+[[generated]]
+id = "yDgj4CKdp409KCl5kej-f"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-zoe.png"
+type = "image"
+title = "Zoe Fashion Influencer"
+
+[[generated]]
+id = "C08Gg_ft-8GkkHEU1L3fw"
+uri = "file://artifacts/soul-sync/src/assets/images/influencer-neo.png"
+type = "image"
+title = "Neo Gaming Influencer"
+
+[[generated]]
+id = "oWdr2L1BwKOq8Ze9lDd-_"
+uri = "file://artifacts/soul-sync/src/assets/images/hero-bg.png"
+type = "image"
+title = "Hero Abstract Background"

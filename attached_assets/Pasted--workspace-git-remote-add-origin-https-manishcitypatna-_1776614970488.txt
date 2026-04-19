@@ -1,0 +1,47 @@
+~/workspace$ git remote add origin https://manishcitypatna:$GITHUB_PERSONAL_ACCESS_TOKEN@github.com/manishcitypatna/syncSoul_replit.git
+~/workspace$ echo "# syncSoul_replit" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/manishcitypatna/syncSoul_replit.git
+git push -u origin main
+Reinitialized existing Git repository in /home/runner/workspace/.git/
+[main 4f9eadc] first commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+error: remote origin already exists.
+Enumerating objects: 229, done.
+Counting objects: 100% (229/229), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (215/215), done.
+Writing objects: 100% (229/229), 10.30 MiB | 7.37 MiB/s, done.
+Total 229 (delta 35), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (35/35), done.
+remote: error: GH013: Repository rule violations found for refs/heads/main.
+remote: 
+remote: - GITHUB PUSH PROTECTION
+remote:   —————————————————————————————————————————
+remote:     Resolve the following violations before pushing again
+remote: 
+remote:     - Push cannot contain secrets
+remote: 
+remote:     
+remote:      (?) Learn how to resolve a blocked push
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+remote:     
+remote:     
+remote:       —— Stripe API Key ————————————————————————————————————
+remote:        locations:
+remote:          - commit: 7a9e424a81d61361f29b26ebca8898107289f1aa
+remote:            path: artifacts/soul-sync/src/pages/dashboard/SettingsPage.tsx:125
+remote:     
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+remote:        https://github.com/manishcitypatna/syncSoul_replit/security/secret-scanning/unblock-secret/3CaDo6kYL4pqD7ITkuWeTvgfjq1
+remote:     
+remote: 
+remote: 
+To https://github.com/manishcitypatna/syncSoul_replit.git
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/manishcitypatna/syncSoul_replit.git'
+~/workspace$ 
